@@ -1,0 +1,40 @@
+# Data and training artifacts
+data/
+outputs/
+runs/
+wandb/
+.ultralytics/
+
+# Model weights and large experiment files
+*.pt
+*.pth
+*.onnx
+*.engine
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Ultralytics caches
+*.cache
+*.npy
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Jupyter and editor metadata
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS metadata
+.DS_Store
+Thumbs.db
